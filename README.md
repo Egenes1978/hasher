@@ -4,10 +4,10 @@
 
 **Modüler Python hash analiz ve kırma CLI aracı**
 
-![Tests](https://github.com/Egenes1978/hasher/actions/workflows/tests.yml/badge.svg)
-![Release](https://img.shields.io/github/v/release/Egenes1978/hasher?color=blue)
-![License](https://img.shields.io/github/license/Egenes1978/hasher?color=green)
-![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
+[![Tests](https://img.shields.io/github/actions/workflow/status/Egenes1978/hasher/tests.yml?branch=main&label=Tests&logo=github)](https://github.com/Egenes1978/hasher/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/github/license/Egenes1978/hasher?label=License&color=007EC6)
+![Platform](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=white)
 
 </div>
 
