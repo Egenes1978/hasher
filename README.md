@@ -1,3 +1,35 @@
+<div align="center">
+
+# hasher
+
+**Modüler Python hash analiz ve kırma CLI aracı**
+
+![Tests](https://github.com/Egenes1978/hasher/actions/workflows/tests.yml/badge.svg)
+![Release](https://img.shields.io/github/v/release/Egenes1978/hasher?color=blue)
+![License](https://img.shields.io/github/license/Egenes1978/hasher?color=green)
+![Python](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)
+
+</div>
+
+### Çalışma Hattı
+
+```mermaid
+flowchart LR
+    A["Hash Girişi"] --> B["Ayrıştırma & Potfile"]
+    B --> C["Python / libxcrypt"]
+    C --> D["Toplu GPU Oturumu"]
+    D --> E["Red Team Geri Besleme"]
+    E --> F["Sonuç & Kayıt"]
+```
+
+### Tek Satır Kurulum
+
+```bash
+pip install git+https://github.com/Egenes1978/hasher.git
+```
+
+---
+
 # hasher
 
 Sifir-flag otopilot, paralel PBKDF2 ve donanim-farkindali GPU/CPU hash kirma
@@ -14,7 +46,7 @@ GPU taramasi yapar.
 ## Kurulum
 
 ```bash
-git clone <bu-repo>
+git clone https://github.com/Egenes1978/hasher.git
 cd hasher
 pip install -e .
 ```
@@ -102,3 +134,7 @@ calistirmaz; yalnizca saf/izole edilebilir mantigi dogrular.
 ## Lisans
 
 MIT (bkz. `LICENSE`).
+
+---
+
+> **Yasal Uyarı:** Bu araç yalnızca yetkili güvenlik testleri, sızma testi çalışmaları ve eğitim amaçlıdır. İzinsiz sistemlerde veya yetkisiz veriler üzerinde kullanımı tamamen kullanıcının sorumluluğundadır.

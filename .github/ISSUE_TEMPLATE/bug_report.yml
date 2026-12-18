@@ -1,0 +1,43 @@
+name: Hata Bildirimi (Bug Report)
+description: Beklenmeyen bir davranış veya hata bildir
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Sorunun açıklaması
+      description: Ne oldu ve ne olmasını bekliyordunuz?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Tekrarlama adımları
+      placeholder: |
+        1. Şu komutu çalıştırdım: hasher ...
+        2. Şu hata çıktı: ...
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: hasher sürümü (hasher -v)
+      placeholder: "hasher 1.6.3"
+    validations:
+      required: true
+
+  - type: input
+    id: env
+    attributes:
+      label: İşletim sistemi ve Python sürümü
+      placeholder: "Bazzite / Ubuntu 24.04 - Python 3.12"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Terminal çıktısı / hata kaydı
+      render: shell
