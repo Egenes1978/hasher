@@ -52,4 +52,4 @@ jobs:
       - name: Ruff ile kod analizi (bilgi amaçlı)
         run: |
           python -m pip install ruff
-          ruff check .
+          ruff check --exit-zero .
